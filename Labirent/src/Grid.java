@@ -198,13 +198,13 @@ public class Grid extends JFrame {
         stack.push(startBlock);
         visited.add(startBlock);
 
-        timer = new Timer(delay, null); // Delay slider'dan gelen deðeri kullan
+        timer = new Timer(delay, null); // Delay slider'dan gelen deÄŸeri kullan
         timer.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
 
                 if (stopSolving) {
-                    solveButton.setText("Solve Maze"); // Stop sýrasýnda buton metnini deðiþtir
+                    solveButton.setText("Solve Maze"); // Stop sÄ±rasÄ±nda buton metnini deÄŸiÅŸtir
                     timer.stop();
                     return;
                 }
@@ -213,7 +213,7 @@ public class Grid extends JFrame {
 
                 if (currentBlock == endBlock) {
                     System.out.println("Maze solved!");
-                    solveButton.setText("Solve Maze"); // Çözüm tamamlandýðýnda buton metnini deðiþtir
+                    solveButton.setText("Solve Maze"); // Ã‡Ã¶zÃ¼m tamamlandÄ±ÄŸÄ±nda buton metnini deÄŸiÅŸtir
                     timer.stop();
 
                     List<Block> path = new ArrayList<>();
